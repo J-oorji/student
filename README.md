@@ -1,0 +1,2 @@
+# student
+aq iwyeba tavgadasavali
